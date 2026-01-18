@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "65564229108",
+    "project_id": "fir-codelab-8c5cd",
+    "storage_bucket": "fir-codelab-8c5cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:65564229108:android:2f26820b5b26f117eb8da1",
+        "android_client_info": {
+          "package_name": "ua.danich.composefirebasecodelab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOqkJkcT6rmDts0MSlLZjHHYvxeCaSc5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
